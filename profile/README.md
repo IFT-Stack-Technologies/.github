@@ -148,7 +148,7 @@
 <div align="center">
   <a href="https://ziratech.vn"><img src="https://img.shields.io/badge/🌐_Website-ziratech.vn-FF5722?style=for-the-badge" alt="Website"/></a>
   &nbsp;
-  <a href="mailto:contact@ziratech.vn"><img src="https://img.shields.io/badge/📧_Email-contact@ziratech.vn-FF7043?style=for-the-badge" alt="Email"/></a>
+  <a href="mailto:info@ziratech.vn"><img src="https://img.shields.io/badge/📧_Email-info@ziratech.vn-FF7043?style=for-the-badge" alt="Email"/></a>
   &nbsp;
   <a href="tel:+84327275448"><img src="https://img.shields.io/badge/📞_Hotline-0327_275_448-FF9800?style=for-the-badge" alt="Phone"/></a>
   <br/><br/>
